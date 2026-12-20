@@ -1,6 +1,6 @@
 # k-widgets-split
 
-K1234 · 分栏布局 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1234 · 分栏布局 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 双面板可拖拽分栏布局器，扣减分隔条宽度并按两栏最小尺寸约束钳制拖拽位置，禁止面板坍缩。
 
@@ -11,7 +11,7 @@ K1234 · 分栏布局 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import widgets_split;`：
 
 ```sh
-k add kense-labs/k-widgets-split --version "^0.1.0"
+k add kense-labs/k-widgets-split --version "^0.1.1"
 k lock
 k audit
 ```
