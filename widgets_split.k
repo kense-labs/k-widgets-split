@@ -1,7 +1,7 @@
 namespace widgets_split;
 
 import std;
-import .internal.core;
+import .internal.widgets_split_core;
 
 struct SplitResult {
     ok:     bool = false,
@@ -25,7 +25,7 @@ fn resize_split(total_w: i64, divider_w: i64, min_a: i64, min_b: i64, req_a: i64
     if min_a + min_b > avail {
         return SplitResult { ok: false, rc: 2, .. };
     }
-    let a = core::clamp_i64(req_a, min_a, avail - min_b);
+    let a = widgets_split_core::clamp_i64(req_a, min_a, avail - min_b);
     let b = avail - a;
     return SplitResult { ok: true, rc: 0, pane_a: a, pane_b: b };
 }
