@@ -10,14 +10,14 @@ struct SplitResult {
     pane_b: i64  = 0,
 }
 
-fn split_diagnostic(rc: i64) -> const u8[:] {
+inline fn split_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_split_params"; }
     if rc == 2 { return "insufficient_container_width"; }
     return "unknown_error";
 }
 
-fn resize_split(total_w: i64, divider_w: i64, min_a: i64, min_b: i64, req_a: i64) -> SplitResult {
+inline fn resize_split(total_w: i64, divider_w: i64, min_a: i64, min_b: i64, req_a: i64) -> SplitResult {
     if total_w <= 0 || divider_w < 0 || min_a < 0 || min_b < 0 {
         return SplitResult { ok: false, rc: 1, .. };
     }
